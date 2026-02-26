@@ -1,0 +1,54 @@
+\<!DOCTYPE html>
+<html>
+<head>
+    <title>Numerical Methods Calculator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Numerical Methods Calculator</h1>
+
+    <div class="tabs">
+        <button onclick="showTab('newton')">Newton Raphson</button>
+        <button onclick="showTab('simpson')">Simpson 1/3</button>
+        <button onclick="showTab('taylor')">Taylor Series</button>
+    </div>
+
+    <!-- NEWTON -->
+    <div id="newton" class="tab-content">
+        <input id="nr_function" placeholder="f(x)">
+        <input id="nr_guess" placeholder="Initial Guess">
+        <input id="nr_tol" placeholder="Tolerance">
+        <input id="nr_iter" placeholder="Iterations">
+        <button onclick="calculateNewton()">Calculate</button>
+        <div id="nr_output"></div>
+    </div>
+
+    <!-- SIMPSON -->
+    <div id="simpson" class="tab-content">
+        <input id="sim_function" placeholder="f(x)">
+        <input id="sim_a" placeholder="Lower Limit">
+        <input id="sim_b" placeholder="Upper Limit">
+        <input id="sim_n" placeholder="Even Intervals">
+        <button onclick="calculateSimpson()">Calculate</button>
+        <div id="sim_output"></div>
+    </div>
+
+    <!-- TAYLOR -->
+    <div id="taylor" class="tab-content">
+        <input id="t_function" placeholder="f(x,y)">
+        <input id="t_x" placeholder="Initial x">
+        <input id="t_y" placeholder="Initial y">
+        <input id="t_h" placeholder="Step Size">
+        <input id="t_steps" placeholder="Steps">
+        <button onclick="calculateTaylor()">Calculate</button>
+        <div id="t_output"></div>
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

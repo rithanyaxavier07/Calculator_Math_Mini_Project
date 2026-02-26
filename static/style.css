@@ -1,0 +1,58 @@
+  body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #1e1e2f, #2e2e3e);
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.tabs {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    padding: 10px 20px;
+    margin: 5px;
+    background: #4CAF50;
+    border: none;
+    cursor: pointer;
+    color: white;
+}
+
+.tab-content {
+    display: none;
+    background: #2e2e3e;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input {
+    display: block;
+    margin: 10px 0;
+    padding: 8px;
+    width: 100%;
+}
+
+button {
+    padding: 10px;
+    background: #ff9800;
+    border: none;
+    cursor: pointer;
+}
+
+#nr_output, #sim_output, #t_output {
+    margin-top: 15px;
+    background: #111;
+    padding: 10px;
+}
